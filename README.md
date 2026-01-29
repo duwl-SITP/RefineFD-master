@@ -53,8 +53,7 @@ python train.py \
     --min_lr ${MIN_LR} \
     --img_size ${IMG_SIZE} \
     --device ${DEVICE} \
-    --freeze False \
-    --weight None
+    --freeze False
 ```
 
 This will train the SegNet model and save the best model weights in the `./weights/` directory.
